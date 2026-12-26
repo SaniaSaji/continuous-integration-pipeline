@@ -1,11 +1,7 @@
 
 import pytest
 
-from app import (
-    calculate_disk_usage,
-    check_service_status,
-    calculate_backup_size
-)
+from app import calculate_backup_size, calculate_disk_usage, check_service_status
 
 
 # Test 1: Normal disk usage calculation
